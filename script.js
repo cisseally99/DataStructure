@@ -24,22 +24,22 @@ console.log(result); // Output: 21 (1 + 2 + 3 + 4 + 5 + 6)
 
 
 
-// function dot_product(v1, v2) {
-//     if (v1.length !== v2.length) {
-//         throw new Error("Vectors must be of the same length");
-//     }
+function dot_product(v1, v2) {
+    if (v1.length !== v2.length) {
+        throw new Error("Vectors must be of the same length");
+    }
 
-//     let ps = 0;
-//     for (let i = 0; i < v1.length; i++) {
-//         ps += v1[i] * v2[i];
-//     }
-//     return ps;
-// }
-// function areOrthogonal(v1, v2) {
-//     const product = dot_product(v1, v2);
-//     return product === 0;
-// }
-// // Example usage:
-// const vector1 = [1, 2, 3];
-// const vector2 = [-2, 1, 0];
-// console.log(areOrthogonal(vector1, vector2)); // Output: true or false based on orthogonality   
+    let ps = 0;
+    for (let i = 0; i < v1.length; i++) {
+        ps += v1[i] * v2[i];
+    }
+    return ps;
+}
+function areOrthogonal(v1, v2) {
+    const product = dot_product(v1, v2);
+    return product === 0;
+}
+// Example usage:
+const vector1 = [1, 2, 3];
+const vector2 = [-2, 1, 0];
+console.log(areOrthogonal(vector1, vector2)); // Output: true or false based on orthogonality   
